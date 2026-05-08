@@ -1,0 +1,38 @@
+{
+  "name": "women-safety-sos",
+  "version": "1.0.0",
+  "description": "A lightweight, browser-based SOS system for women's safety with emergency alerts, location tracking, and emergency contact notifications",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "women-safety",
+    "sos-system",
+    "emergency-alert",
+    "location-tracking",
+    "safety"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "jsonwebtoken": "^9.0.0",
+    "mongoose": "^7.0.0",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.1",
+    "passport": "^0.6.0",
+    "passport-local": "^1.0.0",
+    "twilio": "^3.84.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}

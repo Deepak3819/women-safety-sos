@@ -1,0 +1,517 @@
+/* ========================================
+   WOMEN SAFETY SOS - MAIN STYLESHEET
+   ======================================== */
+
+:root {
+    --primary-color: #dc3545;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+
+.hero-section {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    color: white;
+    padding: 80px 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-icon {
+    font-size: 200px;
+    color: rgba(255, 255, 255, 0.1);
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero-section .lead {
+    font-size: 1.3rem;
+    font-weight: 300;
+}
+
+/* ========================================
+   FEATURES SECTION
+   ======================================== */
+
+.features-section {
+    padding: 80px 0;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 2rem;
+}
+
+.feature-card h4 {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.feature-card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ========================================
+   HOW IT WORKS
+   ======================================== */
+
+.how-it-works {
+    padding: 80px 0;
+    background: white;
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+/* ========================================
+   STATS SECTION
+   ======================================== */
+
+.stats-section {
+    padding: 60px 0;
+}
+
+.stats-section h3 {
+    font-weight: 800;
+}
+
+/* ========================================
+   CTA SECTION
+   ======================================== */
+
+.cta-section {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+/* ========================================
+   AUTH PAGE
+   ======================================== */
+
+.auth-page {
+    background: white;
+}
+
+.auth-form-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-features {
+    text-align: left;
+}
+
+.auth-features .fa-check-circle {
+    color: #fff;
+}
+
+/* ========================================
+   DASHBOARD
+   ======================================== */
+
+.sidebar {
+    height: 100%;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.user-profile {
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    color: white;
+}
+
+.avatar-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.nav-link {
+    color: #333 !important;
+    padding: 12px 15px !important;
+    margin: 5px 0;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #f0f0f0;
+    color: #dc3545 !important;
+}
+
+.nav-link.active {
+    background-color: #dc3545;
+    color: white !important;
+}
+
+.dashboard-card {
+    transition: all 0.3s ease;
+}
+
+.dashboard-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+    transform: translateY(-5px);
+}
+
+.tab-content {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========================================
+   SOS PAGE
+   ======================================== */
+
+.sos-page {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+.sos-container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+}
+
+.sos-button {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(220, 53, 69, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    animation: pulse 2s infinite;
+    margin: 0 auto;
+}
+
+.sos-button:hover:not(:active) {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(220, 53, 69, 0.4);
+}
+
+.sos-button:active {
+    transform: scale(0.95);
+}
+
+.sos-button i {
+    font-size: 3rem;
+}
+
+.sos-button span {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+@keyframes pulse {
+    0%, 100% { box-shadow: 0 10px 30px rgba(220, 53, 69, 0.3); }
+    50% { box-shadow: 0 10px 50px rgba(220, 53, 69, 0.5); }
+}
+
+.sos-button-container {
+    position: relative;
+    display: inline-block;
+    margin: 20px 0;
+}
+
+.sos-progress {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 8px solid #e9ecef;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: conic-gradient(#28a745, #f5f7fa);
+    opacity: 0;
+    transition: opacity 0.1s linear;
+}
+
+.alert-details {
+    text-align: left;
+}
+
+.alert-details p {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.alert-details p:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .sos-button {
+        width: 160px;
+        height: 160px;
+        font-size: 1.1rem;
+    }
+
+    .sos-button i {
+        font-size: 2.5rem;
+    }
+
+    .sos-progress {
+        width: 160px;
+        height: 160px;
+    }
+
+    .sos-container {
+        padding: 20px;
+        margin: 10px;
+        border-radius: 10px;
+    }
+
+    .auth-form-container {
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 40px 0;
+    }
+
+    .hero-icon {
+        font-size: 100px;
+        display: none;
+    }
+
+    .sos-button {
+        width: 140px;
+        height: 140px;
+        font-size: 1rem;
+        gap: 8px;
+    }
+
+    .sos-button i {
+        font-size: 2.2rem;
+    }
+
+    .sos-progress {
+        width: 140px;
+        height: 140px;
+        border-width: 6px;
+    }
+
+    .sos-container {
+        padding: 15px;
+        margin: 10px;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .step-number {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+
+    /* Mobile SOS Page Optimization */
+    .sos-page {
+        background-color: #f8f9fa;
+    }
+
+    .sos-page .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .sos-page h2 {
+        font-size: 1.5rem;
+    }
+
+    .sos-page .lead {
+        font-size: 0.95rem;
+    }
+
+    .sos-page .card {
+        border-radius: 10px;
+        border: 1px solid #dee2e6;
+    }
+
+    .success-state h3 {
+        font-size: 1.5rem;
+    }
+
+    .error-state h3 {
+        font-size: 1.5rem;
+    }
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+
+.text-danger-light {
+    color: #f8d7da;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    transition: all 0.3s ease;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(220, 53, 69, 0.3);
+}
+
+.btn-danger:active {
+    transform: translateY(0);
+}
+
+.opacity-25 {
+    opacity: 0.25;
+}
+
+.bg-opacity-10 {
+    opacity: 0.1 !important;
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
+.fade-in {
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-30px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.slide-in {
+    animation: slideIn 0.5s ease;
+}
+
+/* ========================================
+   SCROLLBAR
+   ======================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #dc3545;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #c82333;
+}
